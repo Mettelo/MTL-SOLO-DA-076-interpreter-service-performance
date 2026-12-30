@@ -1,0 +1,3 @@
+# Analysis workspace
+
+Use Excel/LibreOffice or Python. Save your executable SQL, notebook/script or workbook here. Follow the [workflow](../project/GETTING_STARTED.md); produce `outputs/service_summary.csv`, with the columns quarter,scope,completed_requests,successful_requests,success_rate_pct,cancelled_requests,cancellation_pct,complaints,off_contract_requests. No pre-completed solution is provided.

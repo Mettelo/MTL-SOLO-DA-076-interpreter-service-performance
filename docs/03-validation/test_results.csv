@@ -1,0 +1,6 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"No cancellations in success denominator",,,NOT_RUN,
+T2,"successful<=completed",,,NOT_RUN,
+T3,"published rates reconcile within displayed rounding",,,NOT_RUN,
+T4,"same quarters and scope",,,NOT_RUN,
+T5,"five source cells checked.",,,NOT_RUN,
