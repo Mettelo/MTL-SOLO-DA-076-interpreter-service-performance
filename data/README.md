@@ -1,5 +1,8 @@
 # Data acquisition and preparation
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 **Official dataset:** [Ministry of Justice Criminal court statistics quarterly, Q3 2026](https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-july-to-september-2026)
 
 Download the ODS tables and the 'Language interpreter and translation services tool' XLSX (283 KB); use L1 request fulfilment, L2 complaints, L3 off-contract requests. Read the guide linked on publication page and report https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-july-to-september-2026/criminal-court-statistics-quarterly-july-to-september-2026 .
